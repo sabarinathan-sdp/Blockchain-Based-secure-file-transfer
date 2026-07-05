@@ -1,0 +1,149 @@
+.Chat{
+  padding: 5px;
+  background-color: rgb(248, 250, 255);
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+  height: 87vh;
+
+}
+
+.Chat_box {
+  display: flex;
+  flex-direction: column;
+  height: 55vh; 
+  width: 70%; 
+  margin: 0 auto;
+  overflow-y: scroll ; 
+  
+}
+.Chat_left{
+  max-height: 40%;
+}
+
+.Chat_box_right_sender p {
+  background-color: white; 
+  padding: 10px;
+  border-radius: 20px 20px 0px 20px;
+  border: 1px solid #036bc0;
+  margin-left: auto; 
+  max-width: fit-content; 
+  word-wrap: break-word;
+  position: relative;
+  color:#036bc0;
+}
+
+.Chat_box_sender_info {
+  color: rgb(76, 76, 76);
+  text-align: right; 
+}
+
+
+.Chat_box_receiver_info {
+  color:rgb(76, 76, 76);
+  text-align: left;
+
+}
+
+.Chat_box_left_receiver p {
+  background-color: #036bc0; 
+  padding: 10px;
+  border-radius: 0px 20px 20px 20px;
+  margin-right: auto; 
+  max-width: fit-content; 
+  word-wrap: break-word;
+  position: relative;
+  color:rgb(255, 255, 255);
+  font-size: 600;
+}
+
+.Chat_box_left_receiver a {
+  border-bottom: 1px solid;
+}
+
+.Chat_box_right_sender a {
+  border-bottom: 1px solid;
+}
+
+
+.Chat_box_send_img {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  
+}
+
+.Chat_box_send_img input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 20px;
+  outline: none;
+}
+
+.Chat_box_send_img img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+
+.Chat_box_send_img {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.Chat_box_send_img input {
+  width: 100%;
+  background-color: rgba(143, 176, 193, 0.47);
+  outline: none;
+  border: none;
+  padding: 10px;
+  color: #808080;
+  border-radius: 0.5rem;
+  font-size: 1.3rem;
+}
+
+.Chat_box_sender_info span{
+  align-items: center;
+}
+
+.Chat_user_info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  line-height: 1;
+  padding: 1rem;
+  border-radius: 20px;
+  margin: auto;
+  padding: 16px;
+  width: 90%;
+  background-color: rgb(235, 239, 248);
+  box-shadow: rgb(0 0 0 / 25%) 0px 0px 2px;
+}
+
+.Chat_user_info_box h4,
+.Chat_user_info_box p {
+  line-height: 0;
+}
+
+@media only screen and (max-width: 35em) {
+  .Chat {
+    padding: 1rem;
+  }
+
+  .Chat p {
+    font-size: 0.8rem;
+  }
+
+  .Chat small {
+    font-size: 0.8rem;
+  }
+
+  .show {
+    display: none;
+  }
+}

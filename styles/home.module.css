@@ -1,0 +1,62 @@
+.Home{
+    background-color: white;
+    height: fit-content; 
+    
+}
+
+.Home_box{
+    display: grid;
+    padding: 18px;
+    justify-items: center;
+}
+
+.Home_frame{
+    grid-template-columns: 1fr,1fr;
+}
+
+.title_box{
+    display: grid;
+    background:rgb(151, 141, 141);
+    width: 60%;
+    align-items: center;
+    justify-items: center;
+    margin-bottom: 20px;
+    color: antiquewhite;
+    border-radius: 20px;
+}
+
+.Home_info{
+    display: grid;
+    background:gray;
+    width: 48%;
+    height: 12rem;
+    justify-self: left;
+    margin-bottom: 20px;
+    border-radius: 20px;
+}
+
+.Home_info_2{
+    display: grid;
+    background:gray;
+    width: 48%;
+    height: 12rem;
+    justify-self: left;
+    border-radius: 20px;
+}
+
+.Home_info_3{
+    display: grid;
+    background:gray;
+    width: 48%;
+    height: 12rem;
+    justify-self: right;
+    border-radius: 20px;
+}
+
+.Home_info h1{
+    color:white
+}
+
+.Home_info_2 h1{
+    color:white
+}

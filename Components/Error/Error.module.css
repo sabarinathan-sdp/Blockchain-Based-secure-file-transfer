@@ -1,0 +1,20 @@
+
+.Error{
+    position: fixed;
+    inset: 30% 30% 45% 30%;
+    z-index: 1111111111;
+    margin:  0 auto;
+    background-color: #bfc4d0;
+    text-align: center;
+    border-radius: 1rem;
+    padding: 2rem;
+    border-radius: 50px;
+    background: linear-gradient(130deg, #8f86dd, #299994);
+    
+}
+
+@media only screen and (max-width: 35em) {
+    .Error{
+        inset: 10% 10% 55% 10%;
+    }
+}

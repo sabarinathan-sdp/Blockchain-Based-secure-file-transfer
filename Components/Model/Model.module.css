@@ -1,0 +1,122 @@
+
+.Model{
+    width: 85%;
+    margin: 1rem auto;
+    
+}
+.image p{
+    align-content: center;
+    font-size:30px;
+    color: wheat;
+}
+
+.Model_image_box{
+    background: linear-gradient(130deg, #299994,#8f86dd);
+  padding:25px;
+  align-items: center;
+  border-radius: 25px;
+}
+
+.Model_box{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items:  center;
+    gap:10px;
+}
+
+.Model_box_right{
+    margin-top: 100px;
+    justify-content: center;
+
+}
+
+.Model_box_glass{
+  background: linear-gradient(130deg, #8f86dd, #299994);
+  padding:25px;
+  align-items: center;
+  border-radius: 25px;
+}
+
+.Model_box_right h1{
+    font-size: 25px;
+    color: aqua;
+    align-items: center;
+}
+
+.Model_box_right h1 span{
+    display: block;
+    font-size: 5rem;
+}
+
+.Model_box_right_name_info{
+    display: flex;
+    align-items: center;
+    margin-block: 1rem;
+    gap: 1rem;
+    background: linear-gradient(130deg, #231a6f, #0f054c);
+    padding: 1rem;
+    border-radius: .5rem;
+    cursor: pointer;
+}
+
+.Model_box_glass p{
+  padding: 15px;
+  font-size: 30px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+}
+
+.Model_box_right_name_info input{
+    width: 100%;
+    background-color: transparent;
+    outline: none;
+    border: none;
+    color: #c0f6ff;
+}
+
+.Model_box_right_name_btn{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.Model_box_right_name_btn button{
+    outline: none;
+    border: none;
+    color: rgb(235, 239, 248);
+    font-size: 1.2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    background: linear-gradient(130deg, #231a6f, #0f054c);
+    padding: 1rem;
+    border-radius: .5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    cursor: pointer;
+}
+
+@media only screen and (max-width: 35em) {
+    .Model{
+        width: 95%;
+    }
+    .Model_box{
+        grid-template-columns: 1fr;
+    }
+
+    .Model_box_right h1{
+        font-size: 1rem;
+        line-height: 1.2;
+    }
+
+    .Model_box_right h1 span{
+        font-size: 2.5rem;
+    }
+
+    .Model_box_right_name_btn{
+        display: grid;
+        grid-template-columns: 1fr;
+        z-index: 11111;
+    }
+}
